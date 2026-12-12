@@ -1,6 +1,6 @@
 cask "idblink" do
-  version "0.1.0"
-  sha256 "09501b3d31aa482b7a146e51964743f58baa112bd55216f43d7ae76b466aa405"
+  version "0.1.1"
+  sha256 "9992695dedcdcf519404acb9dd0b1c79ed50dbad3a9adeaf8fea5743e0651602"
 
   url "https://github.com/iTophua/i-dblink/releases/download/v#{version}/iDBLink-macos-arm64.dmg"
   name "iDBLink"
